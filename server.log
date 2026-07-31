@@ -1,0 +1,12 @@
+2025-06-08 08:00:00 INFO Server started
+2025-06-08 08:00:05 INFO Listening on port 8080
+2025-06-08 08:00:10 ERROR Database connection failed: timeout
+2025-06-08 08:00:15 WARNING High CPU usage: 85%
+2025-06-08 08:00:20 INFO User login: admin
+2025-06-08 08:00:25 ERROR Failed to load config: file not found
+2025-06-08 08:00:30 WARNING Low disk space: 5% left
+2025-06-08 08:00:35 ERROR Database connection failed: timeout
+2025-06-08 08:00:40 INFO Backup completed
+2025-06-08 08:00:45 ERROR Disk write failed: permission denied
+2025-06-08 08:00:50 WARNING High CPU usage: 92%
+2025-06-08 08:00:55 INFO Server shutdown
